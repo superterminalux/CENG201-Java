@@ -2,7 +2,7 @@ package Lab_6.Exercise_1;
 
 public class Stack {
 
-    private Node top;
+    private Node top; // Points to the top element of the stack
 
     public Stack() {
         top = null;
@@ -18,9 +18,9 @@ public class Stack {
         if (isEmpty()) {
             return null;
         }
-        String data = top.data;
+        String removedData = top.data;
         top = top.next;
-        return data;
+        return removedData;
     }
 
     public String peek() {
@@ -41,17 +41,13 @@ public class Stack {
         }
 
         Node current = top;
-
         while (current != null) {
             System.out.print(current.data);
-
             if (current.next != null) {
                 System.out.print(" -> ");
             }
-
             current = current.next;
         }
-
         System.out.println();
     }
 }

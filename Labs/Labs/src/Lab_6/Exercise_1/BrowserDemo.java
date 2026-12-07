@@ -5,6 +5,7 @@ public class BrowserDemo {
 
         BrowserHistory browser = new BrowserHistory();
 
+        // Visit webpages and test back navigation
         browser.visit("google.com");
         browser.visit("youtube.com");
         browser.goBack();
@@ -12,12 +13,16 @@ public class BrowserDemo {
         browser.visit("Facebook.com");
         browser.goBack();
 
+        // Go forward once
         browser.goForward();
 
+        // Visit a new webpage
         browser.visit("stackoverflow.com");
 
+        // Display the current webpage
         browser.displayCurrentPage();
 
+        // Display the complete browser history
         browser.displayHistory();
     }
 }
