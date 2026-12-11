@@ -2,7 +2,14 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+.idea/
+*.iml
+*.iws
+*.ipr
 .kotlin
+
+### Java ###
+*.class
 
 ### Eclipse ###
 .apt_generated
