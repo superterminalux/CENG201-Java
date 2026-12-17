@@ -19,6 +19,7 @@ public class Passenger {
     }
 
     // Getter Methods
+
     public int getPassengerId() {
         return passengerId;
     }

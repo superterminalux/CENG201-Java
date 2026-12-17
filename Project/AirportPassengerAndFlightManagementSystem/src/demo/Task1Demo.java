@@ -23,21 +23,21 @@ public class Task1Demo {
         System.out.println("\n--- Removing Passenger (ID: 103) ---");
         boolean removed = list.removePassenger(103);
         if (removed) {
-            System.out.println("Passenger id : 103 | removed.");
+            System.out.println("Passenger id : 103 : removed");
         } else {
-            System.out.println("Passenger id : 103 | not found.");
+            System.out.println("Passenger id : 103 : not found");
         }
 
         // Search for one passenger by ID
         System.out.println("\n--- Searching Passenger (ID: 104) ---");
         Passenger found = list.findPassenger(104);
         if (found != null) {
-            System.out.println("Found: \n" + found);
+            System.out.println(found + " : found");
         } else {
-            System.out.println("Passenger not found.");
+            System.out.println("Passenger not found ! ");
         }
 
-        // Print final list
+        // Prints final list
         System.out.println("\n--- Final Passenger List ---");
         list.printList();
     }
