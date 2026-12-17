@@ -2,6 +2,7 @@
 ## Task 1: Passenger List (Singly Linked List)
 ### Test Scenario Output
 ```text
+--- Initial Passenger List ---
 101   | Yaren ALKAN        | TK1821   | Business   | Group 1
 102   | Kaan AKINCI        | PC2190   | Economy    | Group 3
 103   | Marcus VANCE       | EK122    | First      | Group 1
@@ -9,11 +10,10 @@
 105   | Burak SAHIN        | TK2154   | Business   | Group 2
 
 --- Removing Passenger (ID: 103) ---
-Passenger id : 103 | removed.
+Passenger id : 103 : removed
 
 --- Searching Passenger (ID: 104) ---
-Found:
-104   | Defne ARSLAN       | LH1301   | Economy    | Group 2
+104   | Defne ARSLAN       | LH1301   | Economy    | Group 2 : found
 
 --- Final Passenger List ---
 101   | Yaren ALKAN        | TK1821   | Business   | Group 1
@@ -28,9 +28,29 @@ Found:
 
 ## Task 2: Boarding Queue (FIFO)
 ```text
+--- Initial Boarding Queue ---
+101   | TK1821   | Time: 1005
+102   | PC2190   | Time: 1008
+103   | EK122    | Time: 1012
+104   | LH1301   | Time: 1015
+105   | TK2154   | Time: 1019
+106   | TK1821   | Time: 1022
+107   | PC2190   | Time: 1027
+108   | EK122    | Time: 1030
+Size of Queue is : 8
 
-Output
+--- Processing Boarding Requests (Count: 3) ---
+101   | TK1821   | Time: 1005 : Boarded
+102   | PC2190   | Time: 1008 : Boarded
+103   | EK122    | Time: 1012 : Boarded
 
+--- Final Boarding Queue ---
+104   | LH1301   | Time: 1015
+105   | TK2154   | Time: 1019
+106   | TK1821   | Time: 1022
+107   | PC2190   | Time: 1027
+108   | EK122    | Time: 1030
+Size of Queue is : 5
 ```
 
 ### Analysis
