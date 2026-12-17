@@ -10,10 +10,10 @@
 105   | Burak SAHIN        | TK2154   | Business   | Group 2
 
 --- Removing Passenger (ID: 103) ---
-Passenger id : 103 : removed
+Passenger id : 103 : Removed
 
 --- Searching Passenger (ID: 104) ---
-104   | Defne ARSLAN       | LH1301   | Economy    | Group 2 : found
+104   | Defne ARSLAN       | LH1301   | Economy    | Group 2 : Found
 
 --- Final Passenger List ---
 101   | Yaren ALKAN        | TK1821   | Business   | Group 1
