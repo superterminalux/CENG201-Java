@@ -21,7 +21,7 @@ public class Task2Demo {
 
         System.out.println("--- Initial Boarding Queue ---");
         queue.printQueue();
-        System.out.println("Queue size: " + queue.size());
+        System.out.println("Size of Queue is : " + queue.size());
 
         // Dequeue 3 requests
         System.out.println("\n--- Processing Boarding Requests (Count: 3) ---");
@@ -37,6 +37,6 @@ public class Task2Demo {
         // Print final queue
         System.out.println("\n--- Final Boarding Queue ---");
         queue.printQueue();
-        System.out.println("Queue size: " + queue.size());
+        System.out.println("Size of Queue is : " + queue.size());
     }
 }
