@@ -143,12 +143,31 @@ public class PassengerList {
     }
 
     private Node mergeSort(Node leftPointer, Node rightPointer) {
-        Node dummy = new Node(null);
-        Node tail = dummy;
+        if (leftPointer == null) {
+            return rightPointer;
+        }
+        if (rightPointer == null) {
+            return leftPointer;
+        }
+
+        Node resultHead;
+        Node tail;
+
+        int leftRank = classRank(leftPointer.data.getTicketClass());
+        int rightRank = classRank(rightPointer.data.getTicketClass());
+
+        if (leftRank <= rightRank) {
+            resultHead = leftPointer;
+            leftPointer = leftPointer.next;
+        } else {
+            resultHead = rightPointer;
+            rightPointer = rightPointer.next;
+        }
+        tail = resultHead;
 
         while (leftPointer != null && rightPointer != null) {
-            int rightRank = classRank(rightPointer.data.getTicketClass());
-            int leftRank = classRank(leftPointer.data.getTicketClass());
+            rightRank = classRank(rightPointer.data.getTicketClass());
+            leftRank = classRank(leftPointer.data.getTicketClass());
 
             if (leftRank <= rightRank) {
                 tail.next = leftPointer;
@@ -167,6 +186,36 @@ public class PassengerList {
             tail.next = rightPointer;
         }
 
-        return dummy.next;
+        return resultHead;
     }
+
+    /**
+
+    Recursive Function, but it's not suitable for big inputs because of StackOverFlowError
+
+      private Node mergeSort(Node leftPointer, Node rightPointer) {
+
+        if (rightPointer == null) {
+            return leftPointer;
+        }
+
+        if (leftPointer == null) {
+            return rightPointer;
+        }
+
+        int rightRank = classRank(rightPointer.data.getTicketClass());
+        int leftRank = classRank(leftPointer.data.getTicketClass());
+
+        Node result;
+        if (leftRank <= rightRank) {
+            result = leftPointer;
+            result.next = mergeSort(leftPointer.next, rightPointer);
+        } else {
+            result = rightPointer;
+            result.next = mergeSort(leftPointer, rightPointer.next);
+        }
+
+        return result;
+    }
+     **/
 }
