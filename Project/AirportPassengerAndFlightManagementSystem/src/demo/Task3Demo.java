@@ -18,7 +18,7 @@ public class Task3Demo {
 
         System.out.println("--- Initial Boarding Stack ---");
         history.printStack();
-        System.out.println("Stack size: " + history.size());
+        System.out.println("Size of Stack is : " + history.size());
 
         // Peek top record
         System.out.println("\n--- Top Boarding Record (Peek) ---");

@@ -5,13 +5,13 @@ public class BoardingRecord {
     // Defines basic variables
     private int passengerId;
     private String flightNumber;
-    private long boardingTime;
+    private long requestTime;
 
     // Constructor Method
-    public BoardingRecord(int passengerId, String flightNumber, long boardingTime) {
+    public BoardingRecord(int passengerId, String flightNumber, long requestTime) {
         this.passengerId = passengerId;
         this.flightNumber = flightNumber;
-        this.boardingTime = boardingTime;
+        this.requestTime = getRequestTime();
     }
 
     // Getter Methods
@@ -23,13 +23,13 @@ public class BoardingRecord {
         return flightNumber;
     }
 
-    public long getBoardingTime() {
-        return boardingTime;
+    public long getRequestTime() {
+        return requestTime;
     }
 
     // Prints boarding record details
     @Override
     public String toString() {
-        return String.format("%-5d | %-8s | Time: %d", passengerId, flightNumber, boardingTime);
+        return String.format("%-5d | %-8s | Time: %d", passengerId, flightNumber, requestTime);
     }
 }
