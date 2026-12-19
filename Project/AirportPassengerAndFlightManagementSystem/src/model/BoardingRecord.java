@@ -11,7 +11,7 @@ public class BoardingRecord {
     public BoardingRecord(int passengerId, String flightNumber, long requestTime) {
         this.passengerId = passengerId;
         this.flightNumber = flightNumber;
-        this.requestTime = getRequestTime();
+        this.requestTime = requestTime;
     }
 
     // Getter Methods
