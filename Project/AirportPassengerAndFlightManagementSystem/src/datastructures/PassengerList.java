@@ -92,4 +92,44 @@ public class PassengerList {
             current = current.next;
         }
     }
+
+    // Adds the sorting algorithm statements for mergeSort
+    public void sortByTicketClasses() {
+        head = mergeSort(head);
+    }
+
+    private Node mergeSort(Node start) {
+        if (start == null || start.next == null) {
+            return start;
+        }
+
+        Node middle = getMiddle(start);
+        Node rightSide = middle.next;
+        middle.next = null;
+
+        Node leftPointer = mergeSort(start);
+        Node rightPointer = mergeSort(rightSide);
+
+        return mergeSort(leftPointer, rightPointer);
+    }
+
+    private Node getMiddle(Node start) {
+        Node slow = start;
+        Node fast = start.next;
+
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+
+        return slow;
+    }
+
+    private Node mergeSort(Node leftPointer, Node rightPointer) {
+        Node dummy = new Node(null);
+        Node tail = dummy;
+
+        // TODO: will be add merge loop and classRank() helper
+        return dummy.next;
+    }
 }
