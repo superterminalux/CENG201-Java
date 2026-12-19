@@ -125,11 +125,48 @@ public class PassengerList {
         return slow;
     }
 
+    private int classRank(String ticketClass) {
+        if (ticketClass == null) {
+            return 99;
+        }
+
+        String aValue = ticketClass.trim();
+        if (aValue.equalsIgnoreCase("First")) {
+            return 1;
+        } else if (aValue.equalsIgnoreCase("Business")) {
+            return 2;
+        } else if (aValue.equalsIgnoreCase("Economy")) {
+            return 3;
+        }
+
+        return 99;
+    }
+
     private Node mergeSort(Node leftPointer, Node rightPointer) {
         Node dummy = new Node(null);
         Node tail = dummy;
 
-        // TODO: will be add merge loop and classRank() helper
+        while (leftPointer != null && rightPointer != null) {
+            int rightRank = classRank(rightPointer.data.getTicketClass());
+            int leftRank = classRank(leftPointer.data.getTicketClass());
+
+            if (leftRank <= rightRank) {
+                tail.next = leftPointer;
+                leftPointer = leftPointer.next;
+            } else {
+                tail.next = rightPointer;
+                rightPointer = rightPointer.next;
+            }
+
+            tail = tail.next;
+        }
+
+        if (leftPointer != null) {
+            tail.next = leftPointer;
+        } else {
+            tail.next = rightPointer;
+        }
+
         return dummy.next;
     }
 }
