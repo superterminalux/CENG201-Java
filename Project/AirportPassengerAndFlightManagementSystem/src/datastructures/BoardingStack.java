@@ -44,7 +44,7 @@ public class BoardingStack {
         return removed;
     }
 
-    // Returns the top boarding record without removing it
+    // Returns which on the top boarding record without removing it
     public BoardingRecord peek() {
         if (isEmpty()) {
             return null;
@@ -61,7 +61,7 @@ public class BoardingStack {
         return size;
     }
 
-    // Prints all boarding records from top (most recent) to bottom
+    // Prints all boarding records from top to bottom
     public void printStack() {
         if (isEmpty()) {
             System.out.println("Boarding history is empty.");
