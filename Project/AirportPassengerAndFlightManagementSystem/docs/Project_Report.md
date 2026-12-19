@@ -57,9 +57,26 @@ Size of Queue is : 5
 
 ## Task 3: Boarding History (LIFO Stack)
 ```text
+--- Initial Boarding Stack ---
+105   | TK2154   | Time: 1060
+104   | LH1301   | Time: 1055
+103   | EK122    | Time: 1052
+102   | PC2190   | Time: 1048
+101   | TK1821   | Time: 1045
+Stack size: 5
 
-Output
+--- Top Boarding Record (Peek) ---
+105   | TK2154   | Time: 1060 : Top
 
+--- Popping Boarding Records (Count: 2) ---
+105   | TK2154   | Time: 1060 : Removed
+104   | LH1301   | Time: 1055 : Removed
+
+--- Final Boarding Stack ---
+103   | EK122    | Time: 1052
+102   | PC2190   | Time: 1048
+101   | TK1821   | Time: 1045
+Stack size: 3
 ```
 
 ### Analysis
