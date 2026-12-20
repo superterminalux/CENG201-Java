@@ -58,6 +58,20 @@ public class AirportSystem {
         boardingStack.push(record);
     }
 
-    // TODO: implement processBoardingRequest, print methods, and sortAndPrintPassengers
+    public BoardingRecord processBoardingRequest() {
+        BoardingRequest request = boardingQueue.dequeue();
+
+        if(request == null) {
+            System.out.println("Boarding Queue is empty");
+            return null;
+        }
+
+        BoardingRecord record = new BoardingRecord(request.getPassengerId(), request.getFlightNumber(), request.getRequestTime());
+        boardingStack.push(record);
+
+        return record;
+    }
+
+    // TODO: implement print methods and sortAndPrintPassengers
 
 }
