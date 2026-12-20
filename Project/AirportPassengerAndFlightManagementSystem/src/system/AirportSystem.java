@@ -9,19 +9,19 @@ import model.Passenger;
 
 public class AirportSystem {
 
-    // Defines basic requirements
+    // Recalls and defines the passengerList & boardingQueue & BoardingStack again for this class
     private PassengerList passengerList;
     private BoardingQueue boardingQueue;
     private BoardingStack boardingStack;
 
     public AirportSystem() {
-
         passengerList = new PassengerList();
         boardingQueue = new BoardingQueue();
         boardingStack = new BoardingStack();
 
     }
 
+    // Adds a new passenger if the passengerId is not exist
     public void addPassenger(Passenger passenger) {
         if (passenger == null) {
             return;
@@ -35,6 +35,29 @@ public class AirportSystem {
         passengerList.addPassenger(passenger);
     }
 
-    // TODO: implement addBoardingRequest, addBoardingRecord, processBoardingRequest, then print methods, and sortAndPrintPassengers
+    // Adds a boarding request to boardingQueue queue if passenger registered before
+    public void addBoardingRequest(BoardingRequest request) {
+        if (request == null) {
+            return;
+        }
+
+        if (passengerList.findPassenger(request.getPassengerId()) == null) {
+            System.out.println("Passenger ID : " + request.getPassengerId() + " : Not Registered");
+            return;
+        }
+
+        boardingQueue.enqueue(request);
+    }
+
+    // Adds a boarding record to the top of boardingStack
+    public void addBoardingRecord(BoardingRecord record) {
+        if (record == null) {
+            return;
+        }
+
+        boardingStack.push(record);
+    }
+
+    // TODO: implement processBoardingRequest, print methods, and sortAndPrintPassengers
 
 }
