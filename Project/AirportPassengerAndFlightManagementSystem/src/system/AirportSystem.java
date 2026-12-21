@@ -72,6 +72,39 @@ public class AirportSystem {
         return record;
     }
 
-    // TODO: implement print methods and sortAndPrintPassengers
+    // Prints all registered passengers at list -> linkedList
+    public void printPassengers() {
+        passengerList.printList();
+    }
+
+    // Prints all waiting boarding requests -> queue
+    public void printBoardingQueue() {
+        boardingQueue.printQueue();
+        System.out.println("Size of Queue is : " + boardingQueue.size());
+    }
+
+    // Prints all complicated boardings -> stack
+    public void printBoardingStack() {
+        boardingStack.printStack();
+        System.out.println("Size of Stack is : " + boardingStack.size());
+    }
+
+    // Sorts passengers with merge sorting and prints to the list
+    public void sortAndPrintPassengers() {
+        passengerList.sortByTicketClasses();
+        passengerList.printList();
+    }
+
+    // Prints the current 3 datas
+    public void finalPrintSystem() {
+        System.out.println("\n--- Final Passenger List ---");
+        printPassengers();
+
+        System.out.println("\n--- Final Boarding Queue ---");
+        printBoardingQueue();
+
+        System.out.println("\n--- Final Boarding Stack ---");
+        printBoardingStack();
+    }
 
 }
