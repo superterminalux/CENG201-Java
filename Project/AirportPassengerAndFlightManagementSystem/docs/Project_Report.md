@@ -23,7 +23,8 @@ Passenger id : 103 : Removed
 ```
 
 ### Analysis
-
+At task 1, I built a singly list as PassengerList using just a head pointer and a inside class with Node class without using a tail pointer. 
+When addPassenger is empty big-O notation is equal O(1), when it's filled mean that it's not empty; the algorithm skips to next one till the last one, that is why the big-O notation is equal O(n). 
 ---
 
 ## Task 2: Boarding Queue (FIFO)
