@@ -31,7 +31,7 @@ Similarly, findPassenger takes O(1) time when the ID is at the first node, and O
 
 I prefer to use linked list, because it's better than a fixed-size arrays when new passengers are added or these passengers removed. If we want to change something like situations in previous sentence, in arrays, for upgrading the array there must be a new created a longer array and this requires for all each changes, but in a linked list; the size is dynamic and deletions update just the next link without shifting the all data.
 
-In task1Demo; I added five passenger (whose ids' from 101 to 105). When passenger whose id is 103 (Marcus VANCE) was removed, the previous node directly linked to passenger whose id is 104 (Defne ARSLAN). Then the test statement finds ID =  104 correctly, and the final list shows that the four passengers stayed in correct order. 
+In task1Demo; I added five passenger (whose IDs from 101 to 105). When passenger whose id is 103 (Marcus VANCE) was removed, the previous node directly linked to passenger whose id is 104 (Defne ARSLAN). Then the test statement finds ID =  104 correctly, and the final list shows that the four passengers stayed in correct order. 
 ---
 
 ## Task 2: Boarding Queue (FIFO)
@@ -63,7 +63,13 @@ Size of Queue is : 5
 ```
 
 ### Analysis
+At task 2, I used a queue to apply FIFO rule for defining boardingQueue. New requests add to back of queue with enqueue, and the oldest waiting request removes from the front with dequeue. Like reality, at a boarding line, people boards first who arrived first.
 
+If I used a stack with LIFO rule logic, instead of a queue; the newest passenger would board first and the people who came earlier they would stay at the top of the stack and wait for a long time. Probably in a real airport this would cause big issues and confusions. 
+
+Also, BoardingQueue uses linked list, so its size is dynamic and it doesn't have any fixed array size limit. It avoids to waste empty space after dequeue operations. In the BoardingQueue class, I use the both front and rear pointers. Then enqueue() adds a new boarding request directly to the back in O(1) time complexity, and dequeue() removes the first request from front in O(1) time complexity. I know that, because I update a counter on every add and remove operations. Only printQueue() will take O(n) time because it visits every of the waiting requests.
+
+In task2Demo; I added 8 boarding requests (IDs from 101 to 108) and I processed 3 of them (whose ids' 101, 102, 103). In the final queue, 5 requests stayed in the order (IDs from 104 to 108).
 ---
 
 ## Task 3: Boarding History (LIFO Stack)
