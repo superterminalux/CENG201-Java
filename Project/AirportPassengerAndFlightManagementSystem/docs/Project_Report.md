@@ -23,12 +23,12 @@ Passenger id : 103 : Removed
 ```
 
 ### Analysis
-At task 1, firstly I built a singly list in PassengerList using just a head pointer and a inside class with Node class without using a tail pointer. 
+At task 1, firstly I built a singly list in PassengerList using just a head pointer and a inner class with Node class without using a tail pointer. 
 When addPassenger is empty big-O notation (time complexity) is equal O(1), when it's filled mean that it's not empty; the algorithm skips to next one till the last one, that is why the big-O notation (time complexity) is equal O(n). 
-For removePassenger class, if the targeted is there as a head it's directly remove in O(1) time complexity. If the targeted passenger ID is at the next of the head or if it's not in the list, the method walks through the nodes using prev and current pointers. It's O(n) time complexity. 
+For removePassenger method, if the targeted is there as a head it's directly remove in O(1) time complexity. If the targeted passenger ID is at the next of the head or if it's not in the list, the method walks through the nodes using prev and current pointers. It's O(n) time complexity. 
 Similarly, findPassenger takes O(1) time when the ID is at the first node, and O(n) time complexity when it has to check all list node by node.
-I prefer to use linked list, because it's better than a fixed-size arrays when new passengers are added or these passengers removed. If we want to change something like situations in previous sentence, in arrays, for upgrading the array there must be a new created a longer array and this requires for all each changes, but in a linked list; the size is dynamic and deletions updates just the next link without shifting the all data.
-In task1Demo; I added fie passenger (whose ids' from 101 to 105). When passenger whose id is 103 (Marcus VANCE) was removed, the previous node directly linked to passenger whose id is 104 (Defne ARSLAN). Then the test statement founds ID =  104 correctly, and the final list shows that the four passengers stayed in correct order. 
+I prefer to use linked list, because it's better than a fixed-size arrays when new passengers are added or these passengers removed. If we want to change something like situations in previous sentence, in arrays, for upgrading the array there must be a new created a longer array and this requires for all each changes, but in a linked list; the size is dynamic and deletions update just the next link without shifting the all data.
+In task1Demo; I added five passenger (whose ids' from 101 to 105). When passenger whose id is 103 (Marcus VANCE) was removed, the previous node directly linked to passenger whose id is 104 (Defne ARSLAN). Then the test statement finds ID =  104 correctly, and the final list shows that the four passengers stayed in correct order. 
 ---
 
 ## Task 2: Boarding Queue (FIFO)
