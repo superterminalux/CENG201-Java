@@ -98,7 +98,11 @@ Stack size: 3
 ```
 
 ### Analysis
+At task 3, I used stack with LIFO rule for defining the BoardingStack class to keep all completed boarding records. The newest and last record is always placed at the top of stack. Also push(), pop(), peek() and size() operations run in O(1) time complexity without scanning the list, but only printStack() takes O(n) time complexity value. 
 
+If I used a queue instead of a stack for keeping the boarding history; the oldest record would stay at the front and the newest record would stay at the back of the queue. Because of that calling dequeue() operation would remove the earliest passenger instead of the recent one. This would make it hard to program users or other stuff to check the newest record. Accessing the newest record would take O(n) time work. Also, because BoardingStack is built with a linked list, it does not have a fixed array limit, because it's dynamic. 
+
+In task3Demo; I added 5 boarding records (IDs from 101 to 105, times from 1045 to 1060). When I called peek() operation, it showed that latest record (ID 105, time 1060) without deleting it. When after called pop() operation twice, IDs 105 and 104 were removed. Then final stack kept totally 3 records (IDs 103, 102 and 101) from latest to oldest one. 
 ---
 
 ## Task 4: Integrated Airport System & Sorting
