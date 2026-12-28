@@ -66,7 +66,7 @@ Size of Queue is : 5
 ### Analysis
 At task 2, I used a queue to apply FIFO rule for defining boardingQueue. New requests add to back of queue with enqueue, and the oldest waiting request removes from the front with dequeue. Like reality, at a boarding line, people boards first who arrived first.
 
-If I used a stack with LIFO rule logic, instead of a queue; the newest passenger would board first and the people who came earlier they would stay at the top of the stack and wait for a long time. Probably in a real airport this would cause big issues and confusions. 
+If I used a stack with LIFO rule logic, instead of a queue; the newest passenger would board first and the people who came earlier they would stay at the bottom of the stack and wait for a long time. Probably in a real airport this would cause big issues and confusions. 
 
 Also, BoardingQueue uses linked list, so its size is dynamic and it doesn't have any fixed array size limit. It avoids to waste empty space after dequeue operations. In the BoardingQueue class, I use the both front and rear pointers. Then enqueue() adds a new boarding request directly to the back in O(1) time complexity, and dequeue() removes the first request from front in O(1) time complexity. I know that, because I update a counter on every add and remove operations. Only printQueue() will take O(n) time because it visits every of the waiting requests.
 
@@ -96,7 +96,7 @@ Size of Stack is : 5
 103   | EK122    | Time: 1052
 102   | PC2190   | Time: 1048
 101   | TK1821   | Time: 1045
-Stack size: 3
+Size of Stack is : 3
 ```
 
 ### Analysis

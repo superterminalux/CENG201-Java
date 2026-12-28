@@ -191,7 +191,7 @@ public class PassengerList {
 
     /**
 
-    Recursive Function, but it's not suitable for big inputs because of StackOverFlowError
+    Recursive Function, but it's not suitable for large inputs because of StackOverFlowError
 
       private Node mergeSort(Node leftPointer, Node rightPointer) {
 

@@ -43,6 +43,6 @@ public class Task3Demo {
         // Print final stack
         System.out.println("\n--- Final Boarding Stack ---");
         history.printStack();
-        System.out.println("Stack size: " + history.size());
+        System.out.println("Size of Stack is : " + history.size());
     }
 }
