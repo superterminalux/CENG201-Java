@@ -32,6 +32,7 @@ Similarly, findPassenger takes O(1) time when the ID is at the first node, and O
 I prefer to use linked list, because it's better than a fixed-size arrays when new passengers are added or these passengers removed. If we want to change something like situations in previous sentence, in arrays, for upgrading the array there must be a new created a longer array and this requires for all each changes, but in a linked list; the size is dynamic and deletions update just the next link without shifting the all data.
 
 In task1Demo; I added five passenger (whose IDs from 101 to 105). When passenger whose id is 103 (Marcus VANCE) was removed, the previous node directly linked to passenger whose id is 104 (Defne ARSLAN). Then the test statement finds ID =  104 correctly, and the final list shows that the four passengers stayed in correct order. 
+
 ---
 
 ## Task 2: Boarding Queue (FIFO)
@@ -70,6 +71,7 @@ If I used a stack with LIFO rule logic, instead of a queue; the newest passenger
 Also, BoardingQueue uses linked list, so its size is dynamic and it doesn't have any fixed array size limit. It avoids to waste empty space after dequeue operations. In the BoardingQueue class, I use the both front and rear pointers. Then enqueue() adds a new boarding request directly to the back in O(1) time complexity, and dequeue() removes the first request from front in O(1) time complexity. I know that, because I update a counter on every add and remove operations. Only printQueue() will take O(n) time because it visits every of the waiting requests.
 
 In task2Demo; I added 8 boarding requests (IDs from 101 to 108) and I processed 3 of them (whose ids' 101, 102, 103). In the final queue, 5 requests stayed in the order (IDs from 104 to 108).
+
 ---
 
 ## Task 3: Boarding History (LIFO Stack)
@@ -103,6 +105,7 @@ At task 3, I used stack with LIFO rule for defining the BoardingStack class to k
 If I used a queue instead of a stack for keeping the boarding history; the oldest record would stay at the front and the newest record would stay at the back of the queue. Because of that calling dequeue() operation would remove the earliest passenger instead of the recent one. This would make it hard to program users or other stuff to check the newest record. Accessing the newest record would take O(n) time work. Also, because BoardingStack is built with a linked list, it does not have a fixed array limit, because it's dynamic. 
 
 In task3Demo; I added 5 boarding records (IDs from 101 to 105, times from 1045 to 1060). When I called peek() operation, it showed that latest record (ID 105, time 1060) without deleting it. When after called pop() operation twice, IDs 105 and 104 were removed. Then final stack kept totally 3 records (IDs 103, 102 and 101) from latest to oldest one. 
+
 ---
 
 ## Task 4: Integrated Airport System & Sorting

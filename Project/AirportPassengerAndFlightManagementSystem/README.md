@@ -27,6 +27,6 @@ CENG 201 — Data Structures and Algorithms term project implemented in Java fro
    - `demo.Task3Demo`
    - `demo.Main`
 
-## Future Work
+## Future Work Note:
 
-This project serves as the foundation for a more comprehensive airport management system currently in planning. The upcoming version will move beyond hardcoded demo scenarios by reading inputs externally (such as from CSV files) and offering interactive user workflows.
+This project serves as the foundation for a more comprehensive airport management system currently in planning. The upcoming version will move beyond hardcoded demo scenarios by reading inputs externally (such as from CSV files) and offering interactive user workflows. 
